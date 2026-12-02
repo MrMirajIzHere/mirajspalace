@@ -28,7 +28,7 @@ const windows = [
         content: `
             <p>&nbsp;Name: Miraj [mi-raazh]&nbsp;<br>&nbsp;Pronouns: he/they&nbsp;<br><br>
             <a style="border-style: solid; border-width: 2px; color: #C0C0C0;">
-            <img src="https://drive.google.com/thumbnail?id=1BIxoQBdihParDx1kRJxlQtrauQvWKAeJ&amp;sz=w200" href="me.htm" style="height: 147px; width: 200px; border-style: inset; border-width: 2px; background-color: #C0C0C0; margin-left=2px">
+            <img src="https://file.mirajspalace.space/resized/w800/images/gallery/IMG_3630_-_Copy.jpg" href="me.htm" style="height: 147px; width: 200px; border-style: inset; border-width: 2px; background-color: #C0C0C0; margin-left=2px">
             </a><br><br>
 			<button class="winbtn" onclick="window.location.href='about.htm'">More...</button>
             </p>
@@ -61,7 +61,7 @@ const windows = [
         customClass: "maindiv",
         moldImage: "images/othervines/vinesPlaceholder.png",
         content: `
-            <p><img src="https://drive.google.com/thumbnail?id=18JjJItFT32QNWM6o8TjA0GXvdgvZ71gq&sz=w200" style="height: auto; width: 200px; border-style: inset; border-width: 2px; background-color: #C0C0C0;"></p>
+            <p><img src="https://file.mirajspalace.space/resized/h750/images/gallery/4.jpg" style="height: auto; width: 200px; border-style: inset; border-width: 2px; background-color: #C0C0C0;"></p>
             <p><button class="winbtn" onclick="window.location.href='gallery/gallery1.htm'">Old gallery</button></p>
         `
     },
