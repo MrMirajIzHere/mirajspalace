@@ -21,6 +21,7 @@ html, body {
 	margin: 0;
 	padding: 0;
 	height: 100%;
+	overflow: hidden;
 }
 
 body {
@@ -37,7 +38,7 @@ figure {
 
 .layout {
 	display: flex;
-	min-height: 100vh;
+	height: 100vh;
 	align-items: stretch;
 }
 
@@ -148,6 +149,14 @@ div.scroll-container img {
 }
 .dropdown:hover .dropdown-content { display: block; }
 
+.stickercontainer {
+	position: relative;
+	width: 100%;
+}
+.sticker {
+	position: absolute;
+}
+
 .character {
 	filter: sepia(100%) saturate(250%) brightness(65%) hue-rotate(230deg);
 }
@@ -237,6 +246,11 @@ div.scroll-container img {
 				<a href="http://wiby.org/"><img border="0" height="31" width="88" src="http://wiby.org/about/wiby.org.gif"/></a>
 				<a href="https://www.aimp.ru/"><img border="0" height="31" width="88" src="https://www.aimp.ru/images/88x31.png"/></a>
 				<a href="https://lgbtqia.wiki/wiki/LGBTQIA%2B_Wiki"><img border="0" height="31" width="88" src="images/stuffs/lgbtqia+wiki.png"/></a>
+				<div class="stickercontainer" style="min-height: 150px;">
+					<a href="https://delphi.tools/tools/qr-genny">			<img class="sticker" height="80" 	style="transform: rotate(5deg) translate(10%, -10%)" 	src="https://delphi.tools/stickers/lousy/qr-genny.png"			width="auto"></a><br>
+																			<img class="sticker" height="150" 	style="transform: rotate(5deg) translate(95%, -15%)" 	src="images/stuffs/thankyouforvisiting.gif"						width="auto"><br>
+					<a href="https://delphi.tools/tools/font-explorer">		<img class="sticker" height="80" 	style="transform: rotate(-7deg) translate(4%, 10%)" 	src="https://delphi.tools/stickers/lousy/font-explorer.png"		width="auto"></a><br>
+				</div>
 			</p>
 		</div>
 
