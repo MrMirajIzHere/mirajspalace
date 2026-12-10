@@ -131,10 +131,11 @@ const windows = [
   <a href="https://gifcities.org">GifCities</a>&nbsp;</p>
   <p>&nbsp;If you want to <a onclick="document.getElementById('links').style.display = 'inline'">link<a> <br>&nbsp;my website somewhere, <br>&nbsp;you can add it as an&nbsp;<a href="javascript:void(0)" onclick="document.getElementById('embed').style.display = 'inline'">Embed</a>&nbsp;</p><p>
   <span style="text-align: center; display: block;">
-  <a href="https://mirajspalace.space" title="Miraj's Palace">
-  <img alt="Mi's Plc" src="https://mirajspalace.space/images/palaceGIF.gif" />
-  </a></p>
-            </span>
+  <a href="https://mirajspalace.space" title="Miraj's Palace"><img src="images/stuffs/88x31/palaceGIF.gif" border="0" width="auto" height="31" alt="Mj's Plc"/></a><br><br>
+  <a href="https://mirajspalace.space" title="Miraj's Palace"><img src="images/stuffs/150x20/palaceGIF150x20.gif" border="0" width="auto" height="20" alt="Mj's Plc" /></a><br><br>
+  <a href="https://mirajspalace.space" title="Miraj's Palace"><img src="images/stuffs/80x15/palaceGIF80x15.gif" border="0" width="auto" height="15" alt="Mj's Plc" /></a><br>
+  </span>
+  </p>
         `
     },
     
@@ -196,8 +197,17 @@ const windows = [
 			<td>
 			<pre>  <code>
  &lt;a href="https://mirajspalace.space" title="Miraj's Palace"&gt;
-     &lt;img src="https://mirajspalace.space/images/palaceGIF.gif" alt="Mi's Plc" /&gt;
- &lt;/a&gt;</code></pre>
+     &lt;img src="https://mirajspalace.space/images/stuffs/88x31/palaceGIF.gif" border="0" width="auto" height="31" alt="Mj's Plc" /&gt;
+ &lt;/a&gt;
+ 
+ &lt;a href="https://mirajspalace.space" title="Miraj's Palace"&gt;
+     &lt;img src="https://mirajspalace.space/images/stuffs/150x20/palaceGIF150x20.gif" border="0" width="auto" height="20" alt="Mj's Plc" /&gt;
+ &lt;/a&gt;
+ 
+ &lt;a href="https://mirajspalace.space" title="Miraj's Palace"&gt;
+     &lt;img src="https://mirajspalace.space/images/stuffs/80x15/palaceGIF80x15.gif" border="0" width="auto" height="15" alt="Mj's Plc" /&gt;
+ &lt;/a&gt;
+			</code></pre>
 			</td>
 		</tr>
 	</tbody>
