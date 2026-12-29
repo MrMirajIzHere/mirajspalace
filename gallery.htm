@@ -9,7 +9,7 @@
 	<meta content="http://mirajspalace.space" property="og:url" />
 	<meta content="http://mirajspalace.space/images/mirajspalaceEMBED.png" property="og:image" />
 </head>
-<body background="../images/animspace.gif" cellpadding="0" cellspacing="0" style="table: " width="100%">
+<body background="images/animspace.gif" cellpadding="0" cellspacing="0" style="table: " width="100%">
 	<hr/>
 	<p align="center"><strong><span style="font-size: 48px; color: #ffffff; background-color: #464637" id="gallery">&nbsp;Gallery 01&nbsp;</span></strong></p>
 	<p align="center"><span style="font-size: 24px; color: #ffffff;">&nbsp;some may take time to load&nbsp;</span></p>
@@ -22,8 +22,8 @@
 	</div>
 	
 	<p align="center">
-	<a href="#" id="backButton"><img height="61" width="120" src="../images/backlightening.gif"/></a>
-	<a href="#" id="nextButton"><img height="61" width="120" src="../images/next89.gif"/></a>
+	<a href="#" id="backButton"><img height="61" width="120" src="images/backlightening.gif"/></a>
+	<a href="#" id="nextButton"><img height="61" width="120" src="images/next89.gif"/></a>
 	</p>
 	<hr/>
 	<script>
@@ -65,14 +65,14 @@
      changePage(page + 1);
 	});
 	
-	const affTextElement = document.getElementById('affText');
-	if (affTextElement) {
-    if (page === 9 || page === 10) {
-        affTextElement.style.display = 'block';
-    } else {
-        affTextElement.style.display = 'none';
-    }
-	}
+	//const affTextElement = document.getElementById('affText');
+	//if (affTextElement) {
+    //if (page === 9 || page === 10) {
+    //    affTextElement.style.display = 'block';
+    //} else {
+    //    affTextElement.style.display = 'none';
+    //}
+	//}
 	
 	const galleryElement = document.getElementById('gallery');
 	galleryElement.innerHTML = `&nbsp;Gallery ${page.toString().padStart(2, '0')}&nbsp;`;

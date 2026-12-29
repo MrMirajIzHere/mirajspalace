@@ -48,6 +48,7 @@ figure {
 	width: 250px;
 	flex: 0 0 200px;
 	background-color: #705889;
+	background: url("images/98/MARBLE.png");
 	padding: 10px;
 	box-sizing: border-box;
 	border: ridge #985eb7;
@@ -296,7 +297,7 @@ div.scroll-container img {
 					<a href="https://delphi.tools/tools/font-explorer">	<img class="sticker" height="80" 	style="transform: translate(-4px, 50px) rotate(-7deg)" 		src="images/stuffs/stickers/delphitools-font-explorer-sticker.png"		width="auto"></a>
 																		<img class="sticker" height="150" 	style="transform: translate(460px, 20px) rotate(40deg)"		src="images/stuffs/stickers/qr-code-1796850442834.png"					width="auto">
 																		<img class="sticker" height="240" 	style="transform: translate(400px, 150px) rotate(-10deg)"	src="images/stuffs/stickers/P1060583m.gif"								width="auto">
-					<a href="https://delphi.tools/tools/font-explorer">	<img class="sticker" height="80" 	style="transform: translate(-5px, 60px) rotate(14deg)" 		src="images/stuffs/stickers/delphitools-code-genny-sticker.png"			width="auto"></a>
+					<a href="https://delphi.tools/tools/code-genny">	<img class="sticker" height="80" 	style="transform: translate(-5px, 60px) rotate(14deg)" 		src="images/stuffs/stickers/delphitools-code-genny-sticker.png"			width="auto"></a>
 					
 				</div>
 			</p>
@@ -338,12 +339,18 @@ div.scroll-container img {
 				<div style="font-size:32;">"fading fantom"</div>
 				<div style="background-color: #7d3d83; width:12ch;">&nbsp;they/them&nbsp;</div>
 				
-				Not even a proper refsheet, and no real lore yet. Expansion on the world building can be found in the <a style="color: #0f0" href="https://terminal.mirajspalace.space/">mainframe terminal</a><br>
-				(never watched evangelion btw)
-
-				<div class="scroll-container" align="center">
+				They don't have a proper ref sheet :( (never watched evangelion btw)<br>
+				Most of this is dedicated to the larger MP-MFI world building<br>
+				Expansion on the world building can be found in the <a style="color: #0f0" href="https://terminal.mirajspalace.space/">mainframe terminal</a><br>
+				<!--
+				<img class="sticker" height="181" style="transform: translate(-20px, 680px) rotate(5deg) perspective(1000px) rotateY(-30deg); z-index: 10;" src="images/stuffs/stickers/dbdownnote.png" width="220">
+				DON'T FORGET TO FUCKING UNCOMMENT THIS!!!!!!!!!!!!!!-->
+				<div class="scroll-container" no-shuffle align="center">
 				<figure><img src="https://file.mirajspalace.space/resized/h666/images/char_images/fading_fantom/ref.png"/> <figcaption>me</figcaption></figure>
 				<figure><img src="https://file.mirajspalace.space/resized/h666/images/char_images/fading_fantom/lore.png"/> <figcaption>me</figcaption></figure>
+				<figure><img src="https://file.mirajspalace.space/resized/h666/images/char_images/fading_fantom/lore0.jpg"/> <figcaption>me</figcaption></figure>
+				<figure><img src="https://file.mirajspalace.space/resized/h666/images/char_images/fading_fantom/lore1.png"/> <figcaption>me</figcaption></figure>
+				<figure><img src="https://file.mirajspalace.space/resized/h666/images/char_images/fading_fantom/lore2.png"/> <figcaption>me</figcaption></figure>
 				</div>
 			</div>
 		</div>
@@ -358,6 +365,10 @@ function scaleImage() {
 }
 // shuffle
 function shuffleFigures(container) {
+	if (container.hasAttribute('no-shuffle')) {
+		return;
+	}
+	
 	var figures = Array.from(container.children).filter(function (el) {
 		return el.tagName === 'FIGURE';
 	});

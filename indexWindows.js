@@ -62,7 +62,7 @@ const windows = [
         moldImage: "images/othervines/vinesPlaceholder.png",
         content: `
             <p><img src="https://file.mirajspalace.space/resized/h750/images/gallery/4.jpg" style="height: auto; width: 200px; border-style: inset; border-width: 2px; background-color: #C0C0C0;"></p>
-            <p><button class="winbtn" onclick="window.location.href='gallery/gallery1.htm'">Old gallery</button></p>
+            <p><button class="winbtn" onclick="window.location.href='gallery.htm'">Old gallery</button></p>
         `
     },
     
